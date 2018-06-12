@@ -1,5 +1,12 @@
 Welcome to the Nexus2 wiki!
 
+# Getting Started
+1. [Install node.js](https://nodejs.org/en/download/) which comes with npm, a JS package manager. 
+2. On terminal, run `npm` to check if node has been successfully installed
+3. Once installed, navigate to repository directory (i.e. `C:/Users/[username]/Desktop/Nexus2`) and run `npm install`
+4. After all packages have been installed, run application with `npm start`
+5. Once server is successfully running, open on browser at `localhost:3000`
+
 # Updating Apache Configuration on UCLA Server
 1. VPN onto the UCLA network if you're off campus
 2. ssh into the etkspace.scandinavian.ucla.edu space (email Daniel for access) 
