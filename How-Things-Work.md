@@ -1,8 +1,8 @@
 # Index
-* [Overview](#Overview)
- * [Objective](#Objective)
- * [Glossary](#Glossary)
-* [Tab Viewer](#TabViewer)
+* [Overview](How-Things-Work#Overview)
+ * [Objective](How-Things-Work#Objective)
+ * [Glossary](How-Things-Work#Glossary)
+* [Tab Viewer](How-Things-Work#TabViewer)
 # Overview
 ## Objective
 The goal of this documentation is to provide detailed descriptions of how each major component is organized and how each functions. 
