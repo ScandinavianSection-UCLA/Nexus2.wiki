@@ -2,7 +2,7 @@
 * [Overview](How-Things-Work#overview)
  * [Objective](How-Things-Work#objective)
  * [Glossary](How-Things-Work#glossary)
-* [Tab Viewer](How-Things-Work#tabViewer)
+* [Tab Viewer](How-Things-Work#tab-viewer)
 # Overview
 ## Objective
 The goal of this documentation is to provide detailed descriptions of how each major component is organized and how each functions. 
@@ -13,6 +13,6 @@ A self-containing feature that largely functions independently of other features
 ### Artifact
 An element of immutable data received by a component (i.e person, story, place). It is key that an artifact does not get altered within the component that receives it to ensure accurate display of historical information or technical rendering. For instance, a person JSON object containing `name`, `occupation`, `birthday`, etc. [insert example]  
 
-# TabViewer
+# Tab Viewer
 ## Description 
 This component is the framework that provides the logic for tab actions (i.e. viewing, switching, adding, and deleting tabs). To improve efficiency, the logic used for these actions does not follow traditional tab component logic of working with entire instances of tabs. Instead, this component manipulates an array of tab artifacts. Each tab artifact contains tab specific information such as title of the tab, type of artifact the tab should display, and the artifact itself.  
