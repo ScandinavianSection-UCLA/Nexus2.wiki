@@ -5,7 +5,7 @@
 * [Tab Viewer](How-Things-Work#tab-viewer)
 # Overview
 ## Objective
-The goal of this documentation is to provide detailed descriptions of how each major component is organized and how each functions. 
+The goal of this documentation is to provide detailed descriptions of how each major component is organized and functions. Readers should be able to use this to understand the logic flow and HTML structure of each component. 
 
 ## Glossary
 ### Component
