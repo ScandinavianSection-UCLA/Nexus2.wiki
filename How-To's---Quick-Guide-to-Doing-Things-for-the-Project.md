@@ -15,7 +15,8 @@ Welcome to the Nexus2 wiki!
 
 # Updating Project on UCLA Server
 1. VPN onto UCLA network if you're off campus
-2. ssh into the etkspace.scandinavian.ucla.edu space (email Daniel for access)
-3. In `public_html/Nexus2` directory, use `git pull origin master`
-4. Enter `npm install` 
-5. After a couple of hours, the recent project should be served from here
+2. Create the production build locally by running: `npm react-scripts build` This will create minified project files to optimize runtime.  
+3. ssh into the etkspace.scandinavian.ucla.edu space (email Daniel for access)
+4. In `public_html/Nexus2` directory, use `git pull origin master`
+5. Enter `npm install` 
+6. After a couple of hours, the recent project should be served from here
