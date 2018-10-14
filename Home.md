@@ -16,4 +16,4 @@ The objective of this version is to replicate the original application as closel
 5. Once server is successfully running, open on browser at `localhost:3000`
 
 # Troubleshooting
-If you are getting errors with failed to compile, it's likely that node needs to be updated to a specific version. 
+If you are getting errors with failed to compile, it's likely that node needs to be updated to a specific version. Set npm 6.1.0v and node 8.9.4v
