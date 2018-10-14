@@ -14,3 +14,6 @@ The objective of this version is to replicate the original application as closel
 3. Once installed, navigate to repository directory (i.e. `C:/Users/[username]/Desktop/Nexus2`) and run `npm install`
 4. After all packages have been installed, run application with `npm start`
 5. Once server is successfully running, open on browser at `localhost:3000`
+
+# Troubleshooting
+If you are getting errors with failed to compile, it's likely that node needs to be updated to a specific version. 
